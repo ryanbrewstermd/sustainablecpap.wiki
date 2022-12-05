@@ -2,7 +2,7 @@
 
 Lower respiratory tract infections are a major source of newborn and childhood mortality in low-resource settings `(Liu et al. 2016)`. Respiratory support in the form of mechanical ventilation or non-invasive continuous positive airway pressure (CPAP) are essential for clinical management, but current products are often cost-prohibitive and require highly skilled personnel for maintenance and repairs `(Sessions et al 2022)`. Bubble CPAP, in which pressure is safely maintained by submerging the end of the expiratory tubing in water, has emerged as a safe, effective, and affordable alternative. 
 
-The **Sustainable Bubble CPAP** is an open source bubble CPAP system designed by pediatric intensive care physicians in Boston, Massachusetts using only off-the-shelf materials `(Bennett et al. 2018)`. It can be made a fraction of the cost of commercially-available products ($110 USD vs. >$5,000), but with equivalent functionality and reliability.
+The **Sustainable Bubble CPAP** is an open source bubble CPAP system designed by pediatric intensive care physicians in Boston, Massachusetts using off-the-shelf materials `(Bennett et al. 2018)`. It can be made a fraction of the cost of commercially-available products ($110 USD vs. >$5,000), but with equivalent functionality and reliability.
 
 Here, you will find the complete documentation to assemble and test the **Sustainable Bubble CPAP**. Please review the open source license and legal disclaimers prior to implementation in clinical settings. Thank you for your interest in this project and please do not hesitate to contact our team with any questions, concerns, or suggestions!
 
